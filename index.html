@@ -23,7 +23,6 @@
     <link rel="icon" media="(prefers-color-scheme:light)" href="./assets/img/favicon-sy.svg" type="image/svg+xml">
     <script src="./assets/js/favicon-switcher.js" type="application/javascript"></script>
 
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/academicons/1.8.6/css/academicons.min.css" integrity="sha256-uFVgMKfistnJAfoCUQigIl+JfUaP47GrRKjf6CTPVmw=" crossorigin="anonymous">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.11.2/css/all.min.css" integrity="sha256-+N4/V/SbAFiW1MPBCXnfnP9QSN3+Keu+NlB+0ev/YKQ=" crossorigin="anonymous">
     <link rel="stylesheet" href="./assets/css/style.css">
   </head>
@@ -36,7 +35,9 @@
           <li><a href="#education">Education</a></li>
           <!-- Temporarily hidden; remove hidden here and on the internship section to restore. -->
           <li hidden><a href="#internship">Internship</a></li>
-          <li><a href="#publications">Publications</a></li>
+          <li class="show-on-mobile">
+            <a href="./publications.html" target="_blank" rel="noopener" aria-label="Publications (opens in a new tab)">Publications</a>
+          </li>
           <li><a href="#honors">Honors</a></li>
           <li><a href="#services">Services</a></li>
           <li><a href="#contact">Contact</a></li>
@@ -57,10 +58,6 @@
           <a href="mailto:syang671@connect.hkust-gz.edu.cn">
             <i class="fas fa-envelope" aria-hidden="true"></i>
             <span>Email</span>
-          </a>
-          <a href="https://scholar.google.com/citations?user=UOAXc7MAAAAJ">
-            <i class="ai ai-google-scholar" aria-hidden="true"></i>
-            <span>Google Scholar</span>
           </a>
           <a href="https://github.com/script-Yang">
             <i class="fab fa-github" aria-hidden="true"></i>
@@ -105,7 +102,7 @@
               <div class="entry-content">
                 <h3><a href="https://damo.alibaba.com/">DAMO Academy, Alibaba Group</a></h3>
                 <p><strong>Research:</strong> Pre-training, post-training, and evaluation for LLMs and MLLMs</p>
-                <p class="entry-work"><strong>Work:</strong> <a href="https://arxiv.org/abs/2607.24743">ClinFusion</a>, <a href="https://arxiv.org/abs/2606.14697">ClinHallu</a></p>
+                <p class="entry-work"><strong>Work:</strong> <a href="https://arxiv.org/pdf/2607.24743">ClinFusion</a>, <a href="https://arxiv.org/pdf/2606.14697">ClinHallu</a></p>
               </div>
             </article>
 
@@ -116,36 +113,10 @@
               <div class="entry-content">
                 <h3><a href="https://www.houmoai.com/en/">Houmo.ai</a></h3>
                 <p><strong>Research:</strong> Vector quantization, LLM quantization and acceleration</p>
-                <p class="entry-work"><strong>Work:</strong> <a href="https://arxiv.org/abs/2511.06863">VAEVQ</a></p>
+                <p class="entry-work"><strong>Work:</strong> <a href="https://arxiv.org/pdf/2511.06863">VAEVQ</a></p>
               </div>
             </article>
           </div>
-        </section>
-
-        <section class="content-section" id="publications" aria-labelledby="publications-heading">
-          <h2 id="publications-heading">Selected Publications</h2>
-          <ul class="publication-list">
-            <li>
-              <a class="publication-title" href="https://arxiv.org/abs/2606.14697">ClinHallu: A Benchmark for Diagnosing Stage-Wise Hallucinations in Medical MLLM Reasoning.</a>
-              <p><strong>Sicheng Yang</strong>, Hangjie Yuan, Wenjun Zhang, Jinwang Wang, Yichen Qian, Weihua Chen, Fan Wang, Lei Zhu.</p>
-              <p><em>EMNLP 2026 Main Conference.</em></p>
-            </li>
-            <li>
-              <a class="publication-title" href="https://arxiv.org/abs/2511.06863">VAEVQ: Enhancing Discrete Visual Tokenization through Variational Modeling.</a>
-              <p><strong>Sicheng Yang</strong>, Xing Hu, Qiang Wu, Dawei Yang.</p>
-              <p><em>AAAI 2026, Oral.</em></p>
-            </li>
-            <li>
-              <a class="publication-title" href="https://ieeexplore.ieee.org/document/11363325">LCM-Net: LLM-driven Cross-Modality MoE Feature Fusion Network for Cancer Survival Analysis.</a>
-              <p><strong>Sicheng Yang</strong>, Haipeng Zhou, Yijun Yang, Weiming Wang, Shifu Chen, Guang Yang, Huazhu Fu, Lei Zhu.</p>
-              <p><em>IEEE Transactions on Medical Imaging, 2026.</em></p>
-            </li>
-            <li>
-              <a class="publication-title" href="https://arxiv.org/abs/2601.10124">VQ-Seg: Vector-Quantized Token Perturbation for Semi-Supervised Medical Image Segmentation.</a>
-              <p><strong>Sicheng Yang</strong>, Zhaohu Xing, Lei Zhu.</p>
-              <p><em>NeurIPS 2025.</em></p>
-            </li>
-          </ul>
         </section>
 
         <section class="content-section" id="honors" aria-labelledby="honors-heading">

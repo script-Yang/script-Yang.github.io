@@ -96,6 +96,7 @@ strong {
   color: var(--muted);
 }
 
+.nav-links a[aria-current="page"],
 .nav-links a:hover,
 .nav-links a:focus-visible {
   color: var(--heading);
@@ -200,6 +201,7 @@ main {
   scroll-margin-top: 4.5rem;
 }
 
+.content-section h1,
 .content-section h2 {
   margin: 0 0 1rem;
   padding-bottom: 0.4rem;
@@ -338,6 +340,15 @@ main {
   align-items: start;
 }
 
+.publications-page {
+  max-width: 56rem;
+  display: block;
+}
+
+.publications-page h1 {
+  font-size: 1.6rem;
+}
+
 .publication-list {
   border-left: 1px solid var(--border);
 }
@@ -364,6 +375,57 @@ main {
   margin: 0.1rem 0 0;
   font-size: 0.98rem;
   line-height: 1.5;
+}
+
+.publication-meta,
+.publication-links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.35rem 0.7rem;
+}
+
+.publication-meta a {
+  --badge-border: #d4d4d4;
+  display: inline-flex;
+  gap: 6px;
+  color: #333;
+  font: bold 11px/1 Arial, sans-serif;
+  white-space: nowrap;
+}
+
+.publication-meta a:hover,
+.publication-meta a:focus-visible {
+  --badge-border: #999;
+  color: #111;
+}
+
+.publication-meta a > span {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  height: 20px;
+  padding: 0 5px;
+  border: 1px solid var(--badge-border);
+  border-radius: 3px;
+  background: linear-gradient(#fff, #eee);
+}
+
+.publication-meta a > span + span {
+  position: relative;
+  background: #fafafa;
+}
+
+.publication-meta a > span + span::before {
+  content: "";
+  position: absolute;
+  left: -4px;
+  width: 6px;
+  height: 6px;
+  background: inherit;
+  border: solid var(--badge-border);
+  border-width: 0 0 1px 1px;
+  transform: rotate(45deg);
 }
 
 .contact-list {
@@ -433,7 +495,7 @@ main {
     padding: 0 1rem;
   }
 
-  .nav-links {
+  .nav-links > li:not(.show-on-mobile) {
     display: none;
   }
 
