@@ -1,0 +1,489 @@
+@import url("https://fonts.googleapis.com/css2?family=Crimson+Pro:ital,wght@0,400;0,500;0,600;1,500;1,600&display=swap");
+
+:root {
+  color-scheme: light dark;
+  --background: #fff;
+  --text: #4f4f4f;
+  --heading: #002d72;
+  --link: #002d72;
+  --link-hover: #069;
+  --strong: #222;
+  --muted: #595959;
+  --border: #e5e5e5;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background-color: var(--background);
+  color: var(--text);
+  font: 17px/1.65 "Crimson Pro", serif;
+  font-weight: 400;
+}
+
+a {
+  color: var(--link);
+  text-decoration: none;
+}
+
+a:hover,
+a:focus-visible {
+  color: var(--link-hover);
+}
+
+strong {
+  color: var(--strong);
+  font-weight: 500;
+}
+
+.topnav {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  min-height: 57px;
+  background-color: var(--background);
+  border-bottom: 1px solid var(--border);
+}
+
+.topnav-inner {
+  width: min(1200px, 100%);
+  min-height: 56px;
+  margin: 0 auto;
+  padding: 0 1.6rem;
+  display: flex;
+  align-items: center;
+  gap: 1.2rem;
+}
+
+.home-link {
+  margin-right: auto;
+  color: var(--heading);
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+.home-link:hover,
+.home-link:focus-visible {
+  color: var(--link-hover);
+}
+
+.nav-links,
+.contact-list,
+.publication-list,
+.service-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 1.3rem;
+  font-size: 0.96rem;
+}
+
+.nav-links a {
+  color: var(--muted);
+}
+
+.nav-links a[aria-current="page"],
+.nav-links a:hover,
+.nav-links a:focus-visible {
+  color: var(--heading);
+}
+
+.page,
+.publications-page {
+  width: min(1200px, 100%);
+  margin: 0 auto;
+  padding: 1.6rem 1.6rem 3rem;
+}
+
+.page {
+  display: grid;
+  grid-template-columns: 260px minmax(0, 1fr);
+  align-items: start;
+  gap: 3.25rem;
+}
+
+.profile-sidebar {
+  position: sticky;
+  top: 4.3rem;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.profile-avatar {
+  display: block;
+  width: 148px;
+  height: 148px;
+  margin: 0 0 1.15rem;
+  border: 1px solid #d8dfeb;
+  border-radius: 50%;
+  object-fit: cover;
+  background-color: #eef2f8;
+}
+
+.profile-name {
+  margin: 0 0 0.55rem;
+  color: var(--heading);
+  font-size: 1.56rem;
+  font-weight: 600;
+  line-height: 1.1;
+}
+
+.profile-block {
+  margin-top: 0.6rem;
+  margin-bottom: 1.8rem;
+  width: 100%;
+  max-width: 220px;
+}
+
+.profile-line {
+  margin: 0 0 0.8rem;
+}
+
+.school-line {
+  color: var(--muted);
+  font-size: 1.22rem;
+  font-weight: 600;
+}
+
+.social-links-text {
+  width: 100%;
+  max-width: 220px;
+  margin-top: 0.4rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+}
+
+.social-links-text a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.7rem;
+  color: var(--heading);
+  font-size: 1rem;
+  word-break: break-word;
+}
+
+.social-links-text a:hover,
+.social-links-text a:focus-visible {
+  color: var(--link-hover);
+}
+
+.social-links-text i {
+  width: 1.2rem;
+  flex: 0 0 1.2rem;
+  text-align: center;
+  font-size: 1.1rem;
+}
+
+.social-links-text span {
+  min-width: 0;
+}
+
+main {
+  min-width: 0;
+}
+
+.content-section {
+  margin: 0 0 2.4rem;
+  scroll-margin-top: 4.5rem;
+}
+
+.content-section h1,
+.content-section h2 {
+  margin: 0 0 1rem;
+  padding-bottom: 0.4rem;
+  border-bottom: 1px solid var(--border);
+  color: var(--heading);
+  font-size: 1.35rem;
+  font-weight: 600;
+  line-height: 1.1;
+}
+
+.content-section p {
+  margin: 0;
+  font-size: 1.08rem;
+}
+
+.content-section > p + p {
+  margin-top: 0.9rem;
+}
+
+.education-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 0.55rem;
+}
+
+.education-item {
+  padding: 0.7rem 0.85rem;
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  display: grid;
+  grid-template-columns: 32px minmax(0, 1fr);
+  align-items: center;
+  gap: 0.7rem;
+}
+
+.education-item p {
+  margin: 0;
+  font-size: 1rem;
+}
+
+.entry-period {
+  color: var(--muted);
+  font-size: 0.92rem;
+  white-space: nowrap;
+}
+
+.institution-logo {
+  width: 32px;
+  height: 32px;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  flex: 0 0 auto;
+}
+
+.institution-logo img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.institution-logo--hkustgz {
+  border-radius: 8px;
+}
+
+.institution-logo--xjtu {
+  border-radius: 50%;
+  background-color: #fff;
+}
+
+.publications-page {
+  max-width: 56rem;
+}
+
+.publications-page h1 {
+  font-size: 1.6rem;
+}
+
+.publication-list {
+  border-left: 1px solid var(--border);
+}
+
+.publication-list li {
+  padding: 0.1rem 0 0.95rem 1rem;
+}
+
+.publication-list li + li {
+  padding-top: 0.95rem;
+  border-top: 1px solid var(--border);
+}
+
+.publication-title {
+  display: inline-block;
+  margin-bottom: 0.25rem;
+  color: var(--heading);
+  font-size: 1.03rem;
+  font-weight: 600;
+  line-height: 1.35;
+}
+
+.publication-list p {
+  margin: 0.1rem 0 0;
+  font-size: 0.98rem;
+  line-height: 1.5;
+}
+
+.publication-meta,
+.publication-links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.35rem 0.7rem;
+}
+
+.publication-meta a {
+  --badge-border: #d4d4d4;
+  display: inline-flex;
+  gap: 6px;
+  color: #333;
+  font: bold 11px/1 Arial, sans-serif;
+  white-space: nowrap;
+}
+
+.publication-meta a:hover,
+.publication-meta a:focus-visible {
+  --badge-border: #999;
+  color: #111;
+}
+
+.publication-meta a > span {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  height: 20px;
+  padding: 0 5px;
+  border: 1px solid var(--badge-border);
+  border-radius: 3px;
+  background: linear-gradient(#fff, #eee);
+}
+
+.publication-meta a > span + span {
+  position: relative;
+  background: #fafafa;
+}
+
+.publication-meta a > span + span::before {
+  content: "";
+  position: absolute;
+  left: -4px;
+  width: 6px;
+  height: 6px;
+  background: inherit;
+  border: solid var(--badge-border);
+  border-width: 0 0 1px 1px;
+  transform: rotate(45deg);
+}
+
+.contact-list {
+  font-size: 1.08rem;
+}
+
+.service-list {
+  padding: 0.15rem 0 0.15rem 1rem;
+  border-left: 1px solid var(--border);
+  font-size: 1.02rem;
+  line-height: 1.55;
+}
+
+.contact-list li + li {
+  margin-top: 0.25rem;
+}
+
+#back-to-top {
+  width: 100px;
+  height: 30px;
+  border: 1px solid var(--border) !important;
+  border-radius: 0 !important;
+  font: 15px/30px "Crimson Pro", serif !important;
+  text-align: center;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #20212b;
+    --text: #dadbdf;
+    --heading: #3eb7f0;
+    --link: #3eb7f0;
+    --link-hover: #82d4fa;
+    --strong: #eeeff0;
+    --muted: #dadbdf;
+    --border: #3a3b46;
+  }
+
+  #back-to-top {
+    background-color: var(--background) !important;
+    color: var(--text) !important;
+  }
+}
+
+@media screen and (max-width: 960px) {
+  .page {
+    grid-template-columns: 1fr;
+    gap: 1.2rem;
+  }
+
+  .profile-sidebar {
+    position: static;
+    margin-bottom: 1rem;
+  }
+}
+
+@media screen and (max-width: 880px) {
+  .nav-links {
+    gap: 0.9rem;
+    font-size: 0.88rem;
+  }
+}
+
+@media screen and (max-width: 720px) {
+  .topnav-inner {
+    padding: 0 1rem;
+  }
+
+  .nav-links > li:not(.show-on-mobile) {
+    display: none;
+  }
+
+  .page,
+  .publications-page {
+    padding: 1.2rem 1rem 2.5rem;
+  }
+
+  .profile-sidebar {
+    margin-bottom: 1.7rem;
+  }
+
+  .content-section h2 {
+    font-size: 1.35rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    transition: none !important;
+  }
+}
+
+@media print {
+  body {
+    padding: 0.4in;
+    color: #444;
+    font-size: 12pt;
+  }
+
+  .topnav,
+  .social-links-text,
+  #back-to-top {
+    display: none !important;
+  }
+
+  .page,
+  .publications-page {
+    width: 100%;
+    padding: 0;
+  }
+
+  .page {
+    grid-template-columns: 180px minmax(0, 1fr);
+  }
+
+  .profile-sidebar {
+    position: static;
+  }
+}
